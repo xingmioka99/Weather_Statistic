@@ -1,0 +1,27 @@
+{
+  "binomial_30_day_dry_month": {
+    "phnom_penh_p_daily_unhealthy": 0.1912,
+    "phnom_penh_expected_days_per_30": 5.74,
+    "phnom_penh_P_X_ge_5": 0.7049,
+    "phnom_penh_P_X_ge_10": 0.0468,
+    "siem_reap_p_daily_unhealthy": 0.0643,
+    "siem_reap_P_X_ge_5": 0.0408,
+    "sihanoukville_p_daily_unhealthy": 0.0331,
+    "sihanoukville_P_X_ge_5": 0.0028
+  },
+  "poisson_phnom_penh_dry_month": {
+    "n_dry_months": 18,
+    "lambda_mean_unhealthy_days_per_month": 5.78,
+    "empirical_variance_per_month": 64.89,
+    "dispersion_ratio_var_over_mean": 11.23,
+    "P_X_eq_0": 0.0031,
+    "P_X_ge_10": 0.0695
+  },
+  "lognormal_phnom_penh_dry_pm25": {
+    "mu_log_pm25": 2.9893,
+    "sd_log_pm25": 0.5807,
+    "threshold_ug_m3": 35.4,
+    "theoretical_P_pm25_gt_35_4": 0.16,
+    "empirical_P_pm25_gt_35_4": 0.182
+  }
+}

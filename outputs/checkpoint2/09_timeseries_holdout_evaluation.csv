@@ -1,0 +1,5 @@
+model,MAE_ug_m3,RMSE_ug_m3,MAPE_pct
+Holt-Winters Additive ES (s=12),5.98,9.09,20.4
+Seasonal Naive (Lag-12 Baseline),7.62,11.74,24.28
+"SARIMA(1,0,0)(0,1,0,12)",9.75,13.61,36.15
+3-Month Moving Average (Non-Seasonal),10.83,15.83,35.08

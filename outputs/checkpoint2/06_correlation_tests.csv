@@ -1,0 +1,5 @@
+predictor,pearson_r,pearson_p,spearman_rho,spearman_p
+temp_mean,0.2475,4.283e-47,0.2789,8.436e-60
+humidity_mean,-0.3453,1.004e-92,-0.4055,2.389e-130
+wind_speed_mean,-0.2718,8.437e-57,-0.2843,3.597e-62
+precipitation_sum,-0.2563,1.841e-50,-0.346,4.250e-93

@@ -1,0 +1,7 @@
+city,season,n,mean,sd,median,iqr,pct_above_who
+Phnom Penh,Dry,544,23.39,13.48,20.44,17.93,66.73
+Phnom Penh,Wet,552,14.76,8.44,12.88,8.93,36.05
+Siem Reap,Dry,544,17.63,9.97,15.66,13.19,52.39
+Siem Reap,Wet,552,9.01,4.66,7.88,4.32,9.42
+Sihanoukville,Dry,544,15.66,8.18,14.18,11.37,46.69
+Sihanoukville,Wet,552,8.13,3.15,7.46,3.58,3.08

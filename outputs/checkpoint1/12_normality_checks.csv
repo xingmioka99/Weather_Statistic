@@ -1,0 +1,11 @@
+variable,n,skewness,excess_kurtosis,shapiro_W,shapiro_p,normal_at_alpha_0.05
+pm2_5,3288,1.74,3.909,0.8372,8.444e-50,No
+log_pm2_5,3288,0.271,-0.504,0.988,4.786e-16,No
+us_aqi,3288,1.17,2.02,0.9306,1.343e-36,No
+temp_mean,3288,0.33,1.832,0.9701,1.191e-25,No
+humidity_mean,3288,-0.639,-0.468,0.9457,3.335e-33,No
+wind_speed_mean,3288,1.108,1.276,0.9245,8.068e-38,No
+precipitation_sum,3288,2.256,7.323,0.7323,1.846e-58,No
+log_pm2_5 (Phnom Penh),1096,0.065,-0.404,0.9946,5.372e-04,No
+log_pm2_5 (Siem Reap),1096,0.296,-0.594,0.9831,5.847e-10,No
+log_pm2_5 (Sihanoukville),1096,0.392,-0.413,0.9806,6.488e-11,No

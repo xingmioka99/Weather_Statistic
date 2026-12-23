@@ -1,0 +1,4 @@
+group1,group2,mean_diff_g1_minus_g2,ci_95_low,ci_95_high,p_adj,reject_H0
+Phnom Penh,Siem Reap,5.75,4.79,6.71,3.748e-13,True
+Phnom Penh,Sihanoukville,7.175,6.215,8.136,3.748e-13,True
+Siem Reap,Sihanoukville,1.426,0.465,2.386,1.467e-03,True

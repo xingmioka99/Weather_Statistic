@@ -1,0 +1,5 @@
+test_id,comparison,parametric_test,nonparametric_test,estimate_and_95_CI,decision_alpha_0.05
+1A,Dry vs. Wet PM2.5,Welch t = 25.68 (p = 6.37e-130),"Mann-Whitney U = 2,049,755 (p = 3.02e-145)","Mean diff 8.26 [7.63, 8.89]",Reject H0
+1B,Phnom Penh PM2.5 vs. WHO (15),1-sample t = 11.13 (p = 1.25e-27),"Wilcoxon W = 371,034 (p = 5.87e-12)","Mean 19.04 [18.33, 19.75]",Reject H0
+1C,Unhealthy Share: PP vs. SHV,2-prop Z = 9.25 (p = 0.00e+00),Fisher exact p = 4.16e-22,"Diff +9.76 pp [7.74, 11.79]",Reject H0
+1D,Phnom Penh Weekday vs. Weekend,Welch t = -0.66 (p = 0.5103),"Mann-Whitney U = 120,584 (p = 0.6796)","Mean diff -0.55 [-2.19, 1.09]",Fail to reject H0

@@ -1,0 +1,10 @@
+variable,iqr_lower,iqr_upper,iqr_outliers_n,iqr_outliers_pct,z3_outliers_n,z3_outliers_pct
+pm2_5,-9.65,36.26,157,4.77,69,2.1
+pm10,-12.65,49.24,104,3.16,46,1.4
+us_aqi,2.63,108.84,125,3.8,52,1.58
+nitrogen_dioxide,-4.91,12.02,174,5.29,63,1.92
+ozone,0.7,121.91,17,0.52,17,0.52
+temp_mean,24.15,30.95,167,5.08,46,1.4
+humidity_mean,48.5,108.5,0,0.0,3,0.09
+wind_speed_mean,0.05,16.45,94,2.86,39,1.19
+precipitation_sum,-14.65,24.95,189,5.75,68,2.07

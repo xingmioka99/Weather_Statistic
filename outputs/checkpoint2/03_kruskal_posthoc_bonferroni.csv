@@ -1,0 +1,4 @@
+group1,group2,median1,median2,median_diff,U_stat,p_bonferroni,significant_0.05
+Phnom Penh,Siem Reap,15.4,10.16,5.24,804224,1.690e-42,True
+Phnom Penh,Sihanoukville,15.4,9.34,6.06,854590,2.162e-65,True
+Siem Reap,Sihanoukville,10.16,9.34,0.82,641591,1.702e-02,True
